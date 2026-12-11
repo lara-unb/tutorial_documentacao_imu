@@ -1,0 +1,14 @@
+name: Qualidade LARA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lara:
+    uses: lara-unb/.github/.github/workflows/qualidade.yml@main
